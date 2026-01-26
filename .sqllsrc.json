@@ -1,0 +1,10 @@
+{
+  "connections": [
+    {
+      "name": "devops-sqlite",
+      "adapter": "sqlite3",
+      "filename": "./ado.db",
+      "projectPaths": ["."]
+    }
+  ]
+}
